@@ -4,4 +4,4 @@ Learned to create and analyze **Pivot Tables** for summarizing regional and cate
 Improved **data visualization skills** using bar charts, pie charts, and stacked bar charts.
 Gained experience in **interactive dashboard development** using charts and slicers.
 Acquired basic knowledge of **regression analysis** to understand the relationship between discounts and sales.
-<img width="1910" height="1015" alt="image" src="https://github.com/user-attachments/assets/3f8689f8-c8ad-457a-bcb1-2974043e6210" />
+<img width="861" height="682" alt="image" src="https://github.com/user-attachments/assets/045d0d89-f581-4d13-8680-75f56f80c823" />
